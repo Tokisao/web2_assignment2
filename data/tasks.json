@@ -1,0 +1,47 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "title": "Implement router module",
+    "description": "Handle 404 and 405 with Allow header",
+    "status": "in-progress",
+    "dueDate": "2026-12-18",
+    "createdAt": "2026-12-05T12:30:00.000Z",
+    "updatedAt": "2026-12-08T09:15:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "title": "Write validation rules",
+    "description": "Collect all 400 details",
+    "status": "todo",
+    "dueDate": "2026-12-22",
+    "createdAt": "2026-12-10T08:00:00.000Z",
+    "updatedAt": "2026-12-10T08:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "title": "Export Postman collection",
+    "description": "Include 7 endpoints and 4 error cases",
+    "status": "todo",
+    "dueDate": "2026-12-25",
+    "createdAt": "2026-12-12T14:20:00.000Z",
+    "updatedAt": "2026-12-12T14:20:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111105",
+    "title": "Prepare oral defense",
+    "description": "Review event loop and async/await examples",
+    "status": "in-progress",
+    "dueDate": "2026-12-28",
+    "createdAt": "2026-12-15T16:45:00.000Z",
+    "updatedAt": "2026-12-16T11:00:00.000Z"
+  },
+  {
+    "id": "bf7ca846-68d3-414c-a959-3c0aa97404d2",
+    "title": "Prepare slides",
+    "description": "Demo for oral defense",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-25T07:10:59.744Z",
+    "updatedAt": "2026-12-25T07:10:59.744Z"
+  }
+]
