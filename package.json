@@ -1,7 +1,7 @@
 {
-  "name": "assignment1-node-api",
+  "name": "assignment2-express-api",
   "version": "1.0.0",
-  "description": "Pure Node.js REST-style JSON API without frameworks",
+  "description": "Assignment 2 Express 5 MVC API for tasks",
   "type": "module",
   "main": "src/server.js",
   "scripts": {
@@ -12,6 +12,6 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.1.0"
   }
 }

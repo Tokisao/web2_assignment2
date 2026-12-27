@@ -1,5 +1,14 @@
 [
   {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "title": "Read Node.js http docs",
+    "description": "Review streams and status codes",
+    "status": "done",
+    "dueDate": "2026-12-10",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
     "id": "11111111-1111-4111-8111-111111111102",
     "title": "Implement router module",
     "description": "Handle 404 and 405 with Allow header",
@@ -34,14 +43,5 @@
     "dueDate": "2026-12-28",
     "createdAt": "2026-12-15T16:45:00.000Z",
     "updatedAt": "2026-12-16T11:00:00.000Z"
-  },
-  {
-    "id": "bf7ca846-68d3-414c-a959-3c0aa97404d2",
-    "title": "Prepare slides",
-    "description": "Demo for oral defense",
-    "status": "todo",
-    "dueDate": "2027-01-25",
-    "createdAt": "2026-12-25T07:10:59.744Z",
-    "updatedAt": "2026-12-25T07:10:59.744Z"
   }
 ]
